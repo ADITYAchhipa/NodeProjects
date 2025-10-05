@@ -7,7 +7,7 @@ const commands = [
   },
 ];
 
-const rest = new REST({ version: '10' }).setToken('MTM4OTMzMDU5NDc1MTg0MDI5Ng.GFYp79.H6eMRbJs3lsCIUkOOZU8xB2ZZFxW0bNM8ru_wI');
+const rest = new REST({ version: '10' }).setToken(process.env.token); // put token from whatsapp
 
 try {
   console.log('Started refreshing application (/) commands.');
