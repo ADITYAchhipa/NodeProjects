@@ -1,0 +1,1 @@
+headers they include metadata where to send the request the reciver and you can add info in the headers for the request

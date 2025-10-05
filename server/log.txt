@@ -1,0 +1,11 @@
+^5.1.0
+
+1st digit  means major changes here code break means it is not recomend to update if you already created the appliacation
+
+2nd digit remoended changes you can update here it has some changes but not break code
+
+3rd digit minor changes 
+
+^ it can do all minor and recomended changes 5.1.0 to less then  6.0.0
+
+~ only for minor change 5.1.0 to 5.2.0
