@@ -1,5 +1,5 @@
 import { Client, REST, Routes } from 'discord.js';
-
+require('dotenv').config();
 const commands = [
   {
     name: 'ping',
